@@ -1,3 +1,5 @@
+# Bird4Static
+
 Здесь выложены файлы для работы bird4 с сервисами antifilter.download или antifilter.network
 
 Есть 3 режима:
