@@ -17,4 +17,4 @@
 * [Удаление](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка#Удаление)
 ## [Список изменений](https://github.com/DennoN-RUS/Bird4Static/wiki/Изменения)
 
-## [Схема работы](https://github.com/DennoN-RUS/Bird4Static/wiki/Схема.png)
+## [Схема работы](https://github.com/DennoN-RUS/Bird4Static/wiki/raw/Схема.png)
