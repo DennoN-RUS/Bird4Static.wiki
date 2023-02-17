@@ -10,11 +10,10 @@
 
 [Тема на форуме Keenetic](https://forum.keenetic.com/topic/8577-обход-блокировок-с-использованием-bird4/)
 
-## [Установка](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка)
+### [Установка](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка)
 * [Дополнительно](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка#Дополнительно)
-* [Обновление](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка#обновление)
-* [Переустановка](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка#переустанвока)
-* [Удаление](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка#Удаление)
-## [Список изменений](https://github.com/DennoN-RUS/Bird4Static/wiki/Изменения)
-
-## [Схема работы](https://user-images.githubusercontent.com/26696839/219785046-8d7220ba-822b-4ee6-bdc1-97b3b445d49e.png)
+### [Обновление](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка#обновление)
+### [Переустановка](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка#переустанвока)
+### [Удаление](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка#Удаление)
+### [Схема работы](https://github.com/DennoN-RUS/Bird4Static/wiki/Схема)
+### [Список изменений](https://github.com/DennoN-RUS/Bird4Static/wiki/Изменения)
