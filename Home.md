@@ -17,7 +17,10 @@
 * [Обновление](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка#Обновление)
 * [Переустановка](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка#Переустановка)
 * [Удаление](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка#Удаление)
-### [Известные проблемы](https://github.com/DennoN-RUS/Bird4Static/wiki/Проблемы)
+### [Диагностика](https://github.com/DennoN-RUS/Bird4Static/wiki/Диагностика)
+* [Известные проблемы](https://github.com/DennoN-RUS/Bird4Static/wiki/Диагностика#Известные-проблемы)
+* [Полезные команды](https://github.com/DennoN-RUS/Bird4Static/wiki/Диагностика#Полезные-команды)
+* [Бесполезные команды](https://github.com/DennoN-RUS/Bird4Static/wiki/Диагностика#Бесполезные-команды)
 ### [Схема работы](https://github.com/DennoN-RUS/Bird4Static/wiki/Схема)
 ### [Список изменений](https://github.com/DennoN-RUS/Bird4Static/wiki/Изменения)
 
