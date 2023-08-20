@@ -8,7 +8,7 @@
 
 Предназначено для роутеров Keenetic с установленным на них entware, а так же для любой системы с opkg пакетами, и у которых система расположена в каталоге */opt/
 
-[Тема на форуме Keenetic](https://forum.keenetic.com/topic/8577-обход-блокировок-с-использованием-bird4/)
+[Тема на форуме Keenetic](https://forum.keenetic.com/topic/8577-настраиваем-bird4/)
 
 
 ### [Установка](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка)
