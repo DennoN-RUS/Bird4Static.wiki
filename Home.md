@@ -8,7 +8,7 @@
 
 Предназначено для роутеров Keenetic с установленным на них entware, а так же для любой системы с opkg пакетами, и у которых система расположена в каталоге */opt/
 
-[Тема на форуме Keenetic](https://forum.keenetic.com/topic/8577-настраиваем-bird4/)
+[Тема на форуме Keenetic](https://forum.keenetic.com/topic/8577-bird4/)
 
 
 ### [Установка](https://github.com/DennoN-RUS/Bird4Static/wiki/Установка)
@@ -22,7 +22,7 @@
 * [Полезные команды](https://github.com/DennoN-RUS/Bird4Static/wiki/Диагностика#Полезные-команды)
 * [Бесполезные команды](https://github.com/DennoN-RUS/Bird4Static/wiki/Диагностика#Бесполезные-команды)
 ### [Схема работы](https://github.com/DennoN-RUS/Bird4Static/wiki/Схема)
-### [Установка Web интерфейса](https://github.com/DennoN-RUS/Bird4Static/wiki/Web-интерфейс)
+### [Web интерфейс](https://github.com/DennoN-RUS/Bird4Static/wiki/Web-интерфейс)
 ### [Список изменений](https://github.com/DennoN-RUS/Bird4Static/wiki/Изменения)
 
 
