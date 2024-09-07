@@ -1,13 +1,13 @@
-## Установка 
+# Установка Web интерфейса
 
  1. Установить пакет ext-ui `opkg install ext-ui` 
 
  2.  после установки ext-ui добавить файл `/opt/share/www/ext-ui/addons/editlist.php` со следующим содержимым:
-        ```
+        ```php
         <?php
 
         // configuration
-        $url = 'http://192.168.1.1:88/ext-ui/addons/editlist.php';
+        $url = 'http://ip.of.your.router:88/ext-ui/addons/editlist.php';
         $uservpn = '/opt/root/Bird4Static/lists/user-vpn.list';
         $uservpn1 = '/opt/root/Bird4Static/lists/user-vpn1.list';
         $uservpn2 = '/opt/root/Bird4Static/lists/user-vpn2.list';
@@ -58,6 +58,7 @@
             printf('<a href="%s">Moved</a>.', htmlspecialchars($url));
             exit();
         }
+
 
         // read the textfile
         $text = file_get_contents($uservpn);
@@ -119,7 +120,7 @@
         ```
 
 3) и этот для кнопки перезапуска сервиса `/opt/share/www/ext-ui/addons/runbird4static.php` со следующим содержимым:
-    ```
+    ```php
     <?php
     shell_exec("/opt/root/Bird4Static/scripts/add-bird4_routes.sh");
     header('Location: http://192.168.1.1:88/ext-ui/addons/editlist.php');
@@ -128,21 +129,23 @@
     * для работы кнопки перезапуска сервиса нужно выдать права 777 на файл /opt/root/Bird4Static/scripts/add-bird4_routes.sh
 
 4)  файл `/opt/share/www/ext-ui/index.html` отредактировать, добавив после строки:
-    ```
+    ```php
     <meta charset="utf-8" />
     ```
     свою строку обеспечивающую адаптивное отображение на мобильных устройствах:
-    ```
+    ```php
     <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
     ```
     а перед этой строкой:
-    ```
+    ```php
     <a href="addons/info/index.php" target="myframe" title="System Health and Information"><img src="addons/img/btn/linfo.png"></a>
     ```
     вставить свою строку с дополнительной кнопкой:
-    ```
+    ```php
     <a href="addons/editlist.php" target="myframe" title="Edit vpn list"><img src="addons/img/btn/vpn.png"></a>
     ```
     ну или в любое удобное место в том же списке.
 
-    кроме этого нужно положить какую-нибудь иконку размером 48х48 по адресу `/opt/share/www/ext-ui/addons/img/btn/vpn.png` например такую: ![alt text](files/vpn_PNG48.png)
+    кроме этого нужно положить какую-нибудь иконку размером 48х48 по адресу `/opt/share/www/ext-ui/addons/img/btn/vpn.png` например такую:
+    
+    ![alt text](files/vpn_PNG48.png)
