@@ -149,3 +149,5 @@
     кроме этого нужно положить какую-нибудь иконку размером 48х48 по адресу `/opt/share/www/ext-ui/addons/img/btn/vpn.png` например такую:
     
     ![alt text](files/vpn_PNG48.png)
+
+    За инструкцию спасибо [nnm](https://forum.keenetic.com/topic/8577-bird4/?do=findComment&comment=154245)

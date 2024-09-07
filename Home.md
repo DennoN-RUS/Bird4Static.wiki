@@ -22,6 +22,7 @@
 * [Полезные команды](https://github.com/DennoN-RUS/Bird4Static/wiki/Диагностика#Полезные-команды)
 * [Бесполезные команды](https://github.com/DennoN-RUS/Bird4Static/wiki/Диагностика#Бесполезные-команды)
 ### [Схема работы](https://github.com/DennoN-RUS/Bird4Static/wiki/Схема)
+### [Установка Web интерфейса](https://github.com/DennoN-RUS/Bird4Static/wiki/Web-интерфейс)
 ### [Список изменений](https://github.com/DennoN-RUS/Bird4Static/wiki/Изменения)
 
 
