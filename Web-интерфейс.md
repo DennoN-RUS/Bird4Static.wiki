@@ -131,11 +131,11 @@
     * где `192.168.1.1` - локальный ip роутера
     * для работы кнопки перезапуска сервиса нужно выдать права 777 на файл /opt/root/Bird4Static/scripts/add-bird4_routes.sh
 
-4) Файл `/opt/share/www/ext-ui/index.html` отредактировать, добавив после строки:
+4) Файл `/opt/share/www/ext-ui/index.html` отредактировать, после строки:
     ```php
     <meta charset="utf-8" />
     ```
-    свою строку обеспечивающую адаптивное отображение на мобильных устройствах:
+    вставить строку обеспечивающую адаптивное отображение на мобильных устройствах:
     ```php
     <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
     ```
@@ -143,7 +143,7 @@
     ```php
     <a href="addons/info/index.php" target="myframe" title="System Health and Information"><img src="addons/img/btn/linfo.png"></a>
     ```
-    вставить свою строку с дополнительной кнопкой:
+    вставить строку с дополнительной кнопкой:
     ```php
     <a href="addons/editlist.php" target="myframe" title="Edit vpn list"><img src="addons/img/btn/vpn.png"></a>
     ```
