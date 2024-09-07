@@ -4,7 +4,7 @@
 
  1. Установить пакет ext-ui `opkg install ext-ui` 
 
- 2. После установки ext-ui добавить файл `/opt/share/www/ext-ui/addons/editlist.php` со следующим содержимым:
+ 2. После установки ext-ui создать файл `/opt/share/www/ext-ui/addons/editlist.php` со следующим содержимым:
     ```php
     <?php
 
@@ -121,7 +121,7 @@
     ```
     * где `192.168.1.1` - локальный ip роутера
 
-3) Для кнопки перезапуска сервиса добавить файл `/opt/share/www/ext-ui/addons/runbird4static.php` со следующим содержимым:
+3) Для кнопки перезапуска сервиса создать файл `/opt/share/www/ext-ui/addons/runbird4static.php` со следующим содержимым:
     ```php
     <?php
     shell_exec("/opt/root/Bird4Static/scripts/add-bird4_routes.sh");
